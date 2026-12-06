@@ -143,13 +143,14 @@
         "agency": "Polk County Sheriffs Office",
         "in_custody": true,
         "charge_score": 7.57,
-        "photo": "mugshots/polk-2636672.jpg",
+        "photo": null,
         "photo_score": 0.2,
         "score": 0.679,
-        "reel": "reels/polk-2636672.mp4"
+        "reel": "reels/polk-2636672.mp4",
+        "media_id": "18140909728675528"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-05T21:17:30.510525-05:00",
       "id": 4
     },
     {

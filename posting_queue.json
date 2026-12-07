@@ -224,13 +224,14 @@
         "agency": "WINTER GARDEN PD",
         "in_custody": true,
         "charge_score": 4.8,
-        "photo": "mugshots/orange-26039262.jpg",
+        "photo": null,
         "photo_score": 1.0,
         "score": 0.718,
-        "reel": "reels/orange-26039262.mp4"
+        "reel": "reels/orange-26039262.mp4",
+        "media_id": "18157707271537456"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-07T08:07:09.097190-05:00",
       "id": 5
     },
     {

@@ -1,6 +1,6 @@
 {
-  "created_at": "2026-12-10T18:16:57.065609-05:00",
-  "day": "2026-12-09",
+  "created_at": "2026-12-11T18:50:35.023067-05:00",
+  "day": "2026-12-10",
   "entries": [
     {
       "data": {
@@ -48,7 +48,6 @@
         "photo": null,
         "photo_score": 0.25,
         "score": 0.687,
-        "reel": "reels/orange-26039764.mp4",
         "media_id": "18108591029354217"
       },
       "posted": true,
@@ -57,31 +56,63 @@
     },
     {
       "data": {
-        "id": "polk-2637214",
+        "id": "polk-2637367",
         "county": "Polk",
-        "booking_number": "2637214",
-        "booked": "2026-12-09",
-        "name": "OWEN, STEPHANIE",
-        "age": 40,
-        "sex": "F",
+        "booking_number": "2637367",
+        "booked": "2026-12-10",
+        "name": "LEWIS, ZACKARY LUTHER",
+        "age": 21,
+        "sex": "M",
         "charges": [
           {
-            "desc": "Use Medic Marijuana in Veh Aircraf",
-            "statute": "381.986.12C",
+            "desc": "Kidnap Inflict Bodily Harm Terrori",
+            "statute": "787.01.1A3",
             "level": "",
             "degree": "",
-            "detail": "(1 cnts) USE MEDIC MARIJUANA IN VEH AIRCRAFT BOAT",
+            "detail": "(1 cnts) OB KIDNAP INFLICT BDLY HARM TERRORIZE VICT",
+            "count": 1
+          },
+          {
+            "desc": "Dom Viol Battery Touch or Strike",
+            "statute": "784.03.1A1",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) OB Dom Viol Battery Touch or Strike",
+            "count": 1
+          },
+          {
+            "desc": "Information Non Criminal Offense",
+            "statute": "00.00",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) undefined   Information Non Criminal Offense",
+            "count": 1
+          },
+          {
+            "desc": "False Imprisonment of Person",
+            "statute": "787.02.2",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) OB DV FALSE IMRPISONMENT OF PERSON",
+            "count": 1
+          },
+          {
+            "desc": "Hold for another agency DETENTION",
+            "statute": "DETENTION HOLD.",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) HOLD FOR GPS",
             "count": 1
           }
         ],
-        "bond": 1000.0,
-        "agency": "Polk County Sheriffs Office",
-        "in_custody": false,
-        "charge_score": 8.0,
-        "photo": "mugshots/polk-2637214.jpg",
-        "photo_score": 0.19,
-        "score": 0.675,
-        "reel": "reels/polk-2637214.mp4"
+        "bond": 35000.0,
+        "agency": "Other",
+        "in_custody": true,
+        "charge_score": 6.97,
+        "photo": "mugshots/polk-2637367.jpg",
+        "photo_score": 0.02,
+        "score": 0.608,
+        "reel": "reels/polk-2637367.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -89,104 +120,24 @@
     },
     {
       "data": {
-        "id": "orange-26039710",
+        "id": "orange-26039861",
         "county": "Orange",
-        "booking_number": "26039710",
-        "booked": "2026-12-09",
-        "name": "HAZELWOOD, VERONICA MARIE",
-        "age": 48,
-        "sex": "F",
+        "booking_number": "26039861",
+        "booked": "2026-12-10",
+        "name": "PAYTON, KEIMON ROBERT",
+        "age": 24,
+        "sex": "M",
         "charges": [
           {
-            "desc": "FLEE/ELUDE POLICE-FLEE ELUDE LEO WITH LIGHTS SIREN ACTIVE",
-            "statute": "316.1935(2)",
+            "desc": "FLEE/ELUDE POLICE-FLEE ELUDE HIGH SPEED OR DISR SAFETY PERS PROP",
+            "statute": "316.1935(3)(A)",
             "level": "Felony",
-            "degree": "THIRD",
-            "detail": ""
-          },
-          {
-            "desc": "POSSESSION OF FENTANYL",
-            "statute": "893.13(6)(A)-58",
-            "level": "Felony",
-            "degree": "THIRD",
-            "detail": ""
-          },
-          {
-            "desc": "FAILURE OF DEFENDANT TO APPEAR",
-            "statute": "843.15(1)(B)",
-            "level": "Misdemeanor",
-            "degree": "FIRST",
-            "detail": ""
-          },
-          {
-            "desc": "FAILURE OF DEFENDANT TO APPEAR",
-            "statute": "843.15(1)(B)",
-            "level": "Misdemeanor",
-            "degree": "FIRST",
-            "detail": ""
-          },
-          {
-            "desc": "FAILURE OF DEFENDANT TO APPEAR",
-            "statute": "843.15(1)(B)",
-            "level": "Misdemeanor",
-            "degree": "FIRST",
-            "detail": ""
-          },
-          {
-            "desc": "POSSESSION OF DRUG PARAPHERNALIA",
-            "statute": "893.147(1)",
-            "level": "Misdemeanor",
-            "degree": "FIRST",
-            "detail": ""
-          },
-          {
-            "desc": "ATTACH TAG/LIC PLATE TO UNASSIGNED VEHICLE",
-            "statute": "320.261",
-            "level": "Misdemeanor",
             "degree": "SECOND",
             "detail": ""
           },
           {
-            "desc": "DRIVING WHILE LICENSE REVOKED AS HAB. OFF.",
-            "statute": "322.34(5)",
-            "level": "Felony",
-            "degree": "THIRD",
-            "detail": ""
-          }
-        ],
-        "bond": null,
-        "agency": "OCOEE PD",
-        "in_custody": true,
-        "charge_score": 5.2,
-        "photo": "mugshots/orange-26039710.jpg",
-        "photo_score": 1.0,
-        "score": 0.667,
-        "reel": "reels/orange-26039710.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 3
-    },
-    {
-      "data": {
-        "id": "orange-26039708",
-        "county": "Orange",
-        "booking_number": "26039708",
-        "booked": "2026-12-09",
-        "name": "BUTLER, JEREMY",
-        "age": 48,
-        "sex": "M",
-        "charges": [
-          {
-            "desc": "BATTERY ON LAW ENFORCEMENT OFFICER",
-            "statute": "784.07(2)(B)-3",
-            "level": "Felony",
-            "degree": "THIRD",
-            "detail": ""
-          },
-          {
-            "desc": "RESISTING OFFICER WITH VIOLENCE",
-            "statute": "843.01(1)",
+            "desc": "FLEE/ELUDE POLICE-FLEE ELUDE LEO WITH LIGHTS SIREN ACTIVE",
+            "statute": "316.1935(2)",
             "level": "Felony",
             "degree": "THIRD",
             "detail": ""
@@ -199,239 +150,10 @@
             "detail": ""
           },
           {
-            "desc": "DISORDERLY CONDUCT",
-            "statute": "877.03",
-            "level": "Misdemeanor",
-            "degree": "SECOND",
-            "detail": ""
-          },
-          {
-            "desc": "NUISANCE TO HEALTH",
-            "statute": "386.041(1)",
-            "level": "Misdemeanor",
-            "degree": "SECOND",
-            "detail": ""
-          }
-        ],
-        "bond": null,
-        "agency": "ORANGE COUNTY SHERIFF OFFICE",
-        "in_custody": true,
-        "charge_score": 5.7,
-        "photo": "mugshots/orange-26039708.jpg",
-        "photo_score": 0.72,
-        "score": 0.614,
-        "reel": "reels/orange-26039708.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 4
-    },
-    {
-      "data": {
-        "id": "lee-1037243",
-        "county": "Lee",
-        "booking_number": "1037243",
-        "booked": "2026-12-09",
-        "name": "ESTUPINAN LLOPIZ, TAIMY",
-        "age": 41,
-        "sex": "F",
-        "charges": [
-          {
-            "desc": "ROBBERY (ROBBERY SUDDEN SNATCH WITHOUT FIREARM/WEAPON)",
-            "statute": "812.131-2b",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          },
-          {
-            "desc": "BATTERY (TOUCH OR STRIKE)",
-            "statute": "784.03-1a1",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          },
-          {
-            "desc": "TRESPASSING (TRESPASS OCCUPIED STRUCTURE OR CONVEYANCE)",
-            "statute": "810.08-2b",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          }
-        ],
-        "bond": null,
-        "agency": "LEE COUNTY SHERIFFS OFFICE",
-        "in_custody": false,
-        "charge_score": 6.1,
-        "photo": "mugshots/lee-1037243.jpg",
-        "photo_score": 0.42,
-        "score": 0.544,
-        "reel": "reels/lee-1037243.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 5
-    },
-    {
-      "data": {
-        "id": "polk-2637176",
-        "county": "Polk",
-        "booking_number": "2637176",
-        "booked": "2026-12-09",
-        "name": "RIVERA, JOSE ANTONIO",
-        "age": 20,
-        "sex": "M",
-        "charges": [
-          {
-            "desc": "DOM VIOL AGG BATTERY OFFENDER VIC PREGNANT",
-            "statute": "784.045.1B",
-            "level": "",
-            "degree": "",
-            "detail": "(1 cnts) DOM VIOL AGG BATTERY OFFENDER VIC PREGNANT",
-            "count": 1
-          },
-          {
-            "desc": "CRIMINAL MISCHIEF $1000 OR MORE",
-            "statute": "806.13.1B3",
-            "level": "",
-            "degree": "",
-            "detail": "(1 cnts) CRIMINAL MISCHIEF $1000 OR MORE",
-            "count": 11
-          },
-          {
-            "desc": "Criminal Mischief $1000 or more",
-            "statute": "806.13.1B3",
-            "level": "",
-            "degree": "",
-            "detail": "(1 cnts) CRIMINAL MISCHIEF $1000 OR MORE",
-            "count": 10
-          },
-          {
-            "desc": "rowov",
+            "desc": "RESISTING OFFICER WITHOUT VIOLENCE",
             "statute": "843.02",
-            "level": "",
-            "degree": "",
-            "detail": "(1 cnts) rowov",
-            "count": 1
-          },
-          {
-            "desc": "hold for gps",
-            "statute": "DETENTION HOLD.",
-            "level": "",
-            "degree": "",
-            "detail": "(1 cnts) hold for gps",
-            "count": 1
-          }
-        ],
-        "bond": 25000.0,
-        "agency": "Lakeland Police Department",
-        "in_custody": true,
-        "charge_score": 5.4,
-        "photo": "mugshots/polk-2637176.jpg",
-        "photo_score": 0.59,
-        "score": 0.529,
-        "reel": "reels/polk-2637176.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 6
-    },
-    {
-      "data": {
-        "id": "orange-26039752",
-        "county": "Orange",
-        "booking_number": "26039752",
-        "booked": "2026-12-09",
-        "name": "SANCHEZ, ANTONIO L",
-        "age": 27,
-        "sex": "M",
-        "charges": [
-          {
-            "desc": "AGG. BATTERY (GREAT BODILY HARM) DOM. VIO.",
-            "statute": "784.045(1)(A)(1)-16",
-            "level": "Felony",
-            "degree": "SECOND",
-            "detail": ""
-          }
-        ],
-        "bond": null,
-        "agency": "ORANGE COUNTY SHERIFF OFFICE",
-        "in_custody": true,
-        "charge_score": 5.0,
-        "photo": "mugshots/orange-26039752.jpg",
-        "photo_score": 0.67,
-        "score": 0.511,
-        "reel": "reels/orange-26039752.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 7
-    },
-    {
-      "data": {
-        "id": "polk-2637145",
-        "county": "Polk",
-        "booking_number": "2637145",
-        "booked": "2026-12-09",
-        "name": "BURNS, HANNAH MICHELLE",
-        "age": 25,
-        "sex": "F",
-        "charges": [
-          {
-            "desc": "Robbery by Sudden Snatching WO Fir",
-            "statute": "812.131.2B",
-            "level": "",
-            "degree": "",
-            "detail": "(1 cnts) ROBBERY  SUDDEN SNATCHING W O FIREARM WEAPON",
-            "count": 1
-          },
-          {
-            "desc": "Battery Prior Conviction",
-            "statute": "784.03.2",
-            "level": "",
-            "degree": "",
-            "detail": "(1 cnts) BATTERY PRIOR CONVICTION",
-            "count": 1
-          },
-          {
-            "desc": "Criminal Mischief Dmg Property LT",
-            "statute": "806.13.1B1",
-            "level": "",
-            "degree": "",
-            "detail": "(1 cnts) CRMINAL MISCHIEF DMG PROPERTY LT $200",
-            "count": 1
-          }
-        ],
-        "bond": 16250.0,
-        "agency": "Polk County Sheriffs Office",
-        "in_custody": false,
-        "charge_score": 5.71,
-        "photo": "mugshots/polk-2637145.jpg",
-        "photo_score": 0.34,
-        "score": 0.463,
-        "reel": "reels/polk-2637145.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 8
-    },
-    {
-      "data": {
-        "id": "orange-26039717",
-        "county": "Orange",
-        "booking_number": "26039717",
-        "booked": "2026-12-09",
-        "name": "OWENS, KELVON LASHAME",
-        "age": 25,
-        "sex": "M",
-        "charges": [
-          {
-            "desc": "BURGLARY OF STRUCTURE",
-            "statute": "810.02(4)(A)",
-            "level": "Felony",
-            "degree": "THIRD",
+            "level": "Misdemeanor",
+            "degree": "FIRST",
             "detail": ""
           },
           {
@@ -443,51 +165,271 @@
           }
         ],
         "bond": null,
-        "agency": "ORLANDO PD",
+        "agency": "APOPKA PD",
         "in_custody": true,
-        "charge_score": 3.8,
-        "photo": "mugshots/orange-26039717.jpg",
-        "photo_score": 0.77,
-        "score": 0.41,
-        "reel": "reels/orange-26039717.mp4"
+        "charge_score": 5.7,
+        "photo": "mugshots/orange-26039861.jpg",
+        "photo_score": 0.41,
+        "score": 0.599,
+        "reel": "reels/orange-26039861.mp4"
       },
       "posted": false,
       "posted_at": null,
-      "id": 9
+      "id": 3
     },
     {
       "data": {
-        "id": "polk-2637157",
-        "county": "Polk",
-        "booking_number": "2637157",
-        "booked": "2026-12-09",
-        "name": "ELLIS, DOUGLAS DUANE",
-        "age": 50,
+        "id": "lee-1037282",
+        "county": "Lee",
+        "booking_number": "1037282",
+        "booked": "2026-12-10",
+        "name": "CASTANEDA-LOARCA, ISMAEL",
+        "age": 23,
         "sex": "M",
         "charges": [
           {
-            "desc": "BATTERY ON LAW ENFORCEMENT OFFICER",
-            "statute": "784.07.2B",
-            "level": "",
+            "desc": "KIDNAP (COMMIT OR FACILITATE COMMISSION OF FELONY)",
+            "statute": "787.01-1a2",
+            "level": "Felony",
             "degree": "",
-            "detail": "(1 cnts) BATTERY ON LAW ENFORCEMENT OFFICER",
+            "detail": "",
             "count": 1
           },
           {
-            "desc": "Resist Officer with Violence",
-            "statute": "843.01.1",
-            "level": "",
+            "desc": "ROBBERY (ROBBERY SUDDEN SNATCH WITHOUT FIREARM/WEAPON)",
+            "statute": "812.131-2b",
+            "level": "Felony",
             "degree": "",
-            "detail": "(1 cnts) RESIST OFFICER WITH VIOLENCE",
+            "detail": "",
             "count": 1
           },
           {
-            "desc": "POSSESSION OF CANNABIS",
-            "statute": "893.13.6B",
+            "desc": "BURGL (BURGLARY OCCUPIED CONVEYANCE UNARMED)",
+            "statute": "810.02-3d",
+            "level": "Felony",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          },
+          {
+            "desc": "BATTERY (COMMIT DOMESTIC BATTERY BY STRANGULATION)",
+            "statute": "784.041-2a",
+            "level": "Felony",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          }
+        ],
+        "bond": null,
+        "agency": "LEE COUNTY SHERIFFS OFFICE",
+        "in_custody": true,
+        "charge_score": 6.9,
+        "photo": "mugshots/lee-1037282.jpg",
+        "photo_score": 0.01,
+        "score": 0.593,
+        "reel": "reels/lee-1037282.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 4
+    },
+    {
+      "data": {
+        "id": "lee-1037287",
+        "county": "Lee",
+        "booking_number": "1037287",
+        "booked": "2026-12-10",
+        "name": "EDISON, CHARLES JR",
+        "age": 49,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "ROBBERY (ROBBERY WITH NO FIREARM OR WEAPON)",
+            "statute": "812.13-2c",
+            "level": "Felony",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          }
+        ],
+        "bond": 20000.0,
+        "agency": "FORT MYERS POLICE DEPT",
+        "in_custody": true,
+        "charge_score": 6.15,
+        "photo": "mugshots/lee-1037287.jpg",
+        "photo_score": 0.11,
+        "score": 0.538,
+        "reel": "reels/lee-1037287.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 5
+    },
+    {
+      "data": {
+        "id": "orange-26039794",
+        "county": "Orange",
+        "booking_number": "26039794",
+        "booked": "2026-12-10",
+        "name": "TOMLIN, MICHAEL LAMONT",
+        "age": 39,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "WRITTEN/ELEC THREAT TO KILL BODILY HARM ANOTHER",
+            "statute": "836.10(2)(A)",
+            "level": "Felony",
+            "degree": "SECOND",
+            "detail": ""
+          },
+          {
+            "desc": "BATTERY BY STRANGULATION - DOMESTIC VIOLENCE",
+            "statute": "784.041(2)(A)-1",
+            "level": "Felony",
+            "degree": "THIRD",
+            "detail": ""
+          },
+          {
+            "desc": "BATTERY (DOMESTIC VIOLENCE)",
+            "statute": "784.03(1)(A)(1)",
+            "level": "Misdemeanor",
+            "degree": "FIRST",
+            "detail": ""
+          }
+        ],
+        "bond": null,
+        "agency": "ORANGE COUNTY SHERIFF OFFICE",
+        "in_custody": true,
+        "charge_score": 3.85,
+        "photo": "mugshots/orange-26039794.jpg",
+        "photo_score": 0.79,
+        "score": 0.511,
+        "reel": "reels/orange-26039794.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 6
+    },
+    {
+      "data": {
+        "id": "lee-1037293",
+        "county": "Lee",
+        "booking_number": "1037293",
+        "booked": "2026-12-10",
+        "name": "LUMLOCK, RYAN ANTHONY DAVE",
+        "age": 40,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "DRUGS-POSSESS (POSSESS CONTROLLED SUBSTANCE W/O PRESCRIPTION)",
+            "statute": "893.13-6a",
+            "level": "Felony",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          },
+          {
+            "desc": "DRUG EQUIP-POSSESS (AND OR USE)",
+            "statute": "893.147-1",
+            "level": "Felony",
+            "degree": "",
+            "detail": "",
+            "count": 2
+          }
+        ],
+        "bond": 10500.0,
+        "agency": "LEE COUNTY SHERIFFS OFFICE",
+        "in_custody": true,
+        "charge_score": 2.81,
+        "photo": "mugshots/lee-1037293.jpg",
+        "photo_score": 1.0,
+        "score": 0.46,
+        "reel": "reels/lee-1037293.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 7
+    },
+    {
+      "data": {
+        "id": "orange-26039859",
+        "county": "Orange",
+        "booking_number": "26039859",
+        "booked": "2026-12-10",
+        "name": "PAYNE, MALIK MUHAMMED",
+        "age": 33,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "BURGLARY OF DWELLING W/ASSAULT OR BATTERY",
+            "statute": "810.02(1)(B)(1)-9",
+            "level": "Felony",
+            "degree": "FIRST",
+            "detail": ""
+          }
+        ],
+        "bond": null,
+        "agency": "ORANGE COUNTY SHERIFF OFFICE",
+        "in_custody": true,
+        "charge_score": 4.5,
+        "photo": "mugshots/orange-26039859.jpg",
+        "photo_score": 0.27,
+        "score": 0.388,
+        "reel": "reels/orange-26039859.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 8
+    },
+    {
+      "data": {
+        "id": "polk-2637352",
+        "county": "Polk",
+        "booking_number": "2637352",
+        "booked": "2026-12-10",
+        "name": "BAILEY, KRISTOPHER L",
+        "age": 39,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "Unarmed Burglary Occupied Dwelling NO",
+            "statute": "810.02.3A",
             "level": "",
             "degree": "",
-            "detail": "(1 cnts) POSSESSION OF CANNABIS",
-            "count": 1
+            "detail": "(1 cnts) Unarmed Burglary   Occupied Dwelling   NO",
+            "count": 2
+          },
+          {
+            "desc": "Grand Theft of Motor Vehicle",
+            "statute": "812.014.2C6",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) Grand Theft of Motor Vehicle",
+            "count": 2
+          },
+          {
+            "desc": "Resist Officer without Violence",
+            "statute": "843.02",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) Resist Officer without Violence",
+            "count": 2
+          },
+          {
+            "desc": "TAMPERING WITH PHYSICAL EVIDENCE",
+            "statute": "918.13",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) TAMPERING WITH PHYSICAL EVIDENCE",
+            "count": 2
+          },
+          {
+            "desc": "UNLAWFUL USE OF 2 WAY COMMUNICATION DEVICE",
+            "statute": "934.215",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) UNLAWFUL USE OF 2 WAY COMMUNICATION DEVICE",
+            "count": 2
           },
           {
             "desc": "POSS OF METHAMPHETAMINE",
@@ -495,45 +437,140 @@
             "level": "",
             "degree": "",
             "detail": "(1 cnts) POSS OF METHAMPHETAMINE",
+            "count": 2
+          },
+          {
+            "desc": "Possession of MDMA (ESCTASY)",
+            "statute": "893.13.6A",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) Possession of MDMA (ESCTASY)",
             "count": 1
           },
           {
-            "desc": "RESIST OFFICER WITHOUT VIOLENCE",
-            "statute": "843.02",
+            "desc": "Possession of MDMA ESCTASY",
+            "statute": "893.13.6A",
             "level": "",
             "degree": "",
-            "detail": "(1 cnts) RESIST OFFICER WITHOUT VIOLENCE",
+            "detail": "(1 cnts) Possession of MDMA (ESCTASY)",
             "count": 1
           },
           {
-            "desc": "POSS OF DRUG PARAPHERNAL",
-            "statute": "893.147.1",
+            "desc": "Petit Theft 1st Degree $100 $750",
+            "statute": "812.014.2E",
             "level": "",
             "degree": "",
-            "detail": "(1 cnts) POSS OF DRUG PARAPHERNAL",
-            "count": 1
+            "detail": "(1 cnts) Petit Theft 1st Degree $100   $750",
+            "count": 2
           },
           {
-            "desc": "LOITERING OR PROWLING",
-            "statute": "856.021",
+            "desc": "Petit Theft Property Dwelling Curtilage LT $40",
+            "statute": "812.014.2E1",
             "level": "",
             "degree": "",
-            "detail": "(1 cnts) LOITERING OR PROWLING",
-            "count": 1
+            "detail": "(1 cnts) Petit Theft Property Dwelling Curtilage LT $40",
+            "count": 2
+          },
+          {
+            "desc": "Trespass Property Intent to Commit Offense",
+            "statute": "810.09.1A2",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) Trespass Property Intent to Commit Offense",
+            "count": 2
           }
         ],
-        "bond": 12500.0,
+        "bond": 78000.0,
         "agency": "Polk County Sheriffs Office",
         "in_custody": true,
-        "charge_score": 5.25,
-        "photo": "mugshots/polk-2637157.jpg",
-        "photo_score": 0.31,
-        "score": 0.398,
-        "reel": "reels/polk-2637157.mp4"
+        "charge_score": 4.65,
+        "photo": "mugshots/polk-2637352.jpg",
+        "photo_score": 0.18,
+        "score": 0.371,
+        "reel": "reels/polk-2637352.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 9
+    },
+    {
+      "data": {
+        "id": "orange-26039821",
+        "county": "Orange",
+        "booking_number": "26039821",
+        "booked": "2026-12-10",
+        "name": "SINGLETON, JOHN PAUL",
+        "age": 21,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "FLEEING/ATT. TO ELUDE POLICE OFFICER >7/04",
+            "statute": "316.1935(1)-3",
+            "level": "Felony",
+            "degree": "THIRD",
+            "detail": ""
+          }
+        ],
+        "bond": null,
+        "agency": "ORANGE COUNTY SHERIFF OFFICE",
+        "in_custody": true,
+        "charge_score": 4.0,
+        "photo": "mugshots/orange-26039821.jpg",
+        "photo_score": 0.38,
+        "score": 0.366,
+        "reel": "reels/orange-26039821.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 10
+    },
+    {
+      "data": {
+        "id": "polk-2637288",
+        "county": "Polk",
+        "booking_number": "2637288",
+        "booked": "2026-12-10",
+        "name": "SHERMAN, MICHELE ANDREA",
+        "age": 39,
+        "sex": "F",
+        "charges": [
+          {
+            "desc": "DOM VIOL BATTERY TOUCH OR STRIKE",
+            "statute": "784.03.1A1",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) DOM VIOL BATTERY TOUCH OR STRIKE",
+            "count": 1
+          },
+          {
+            "desc": "FALSE IMPRISONMENT OF PERSON",
+            "statute": "787.02.2",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) FALSE IMPRISONMENT OF PERSON",
+            "count": 1
+          },
+          {
+            "desc": "PETIT THEFT",
+            "statute": "812.014.3A",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) PETIT THEFT",
+            "count": 1
+          }
+        ],
+        "bond": 10500.0,
+        "agency": "Winter Haven Police Department",
+        "in_custody": false,
+        "charge_score": 2.86,
+        "photo": "mugshots/polk-2637288.jpg",
+        "photo_score": 0.68,
+        "score": 0.337,
+        "reel": "reels/polk-2637288.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 11
     }
   ]
 }

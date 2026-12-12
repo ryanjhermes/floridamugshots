@@ -109,13 +109,14 @@
         "agency": "Other",
         "in_custody": true,
         "charge_score": 6.97,
-        "photo": "mugshots/polk-2637367.jpg",
+        "photo": null,
         "photo_score": 0.02,
         "score": 0.608,
-        "reel": "reels/polk-2637367.mp4"
+        "reel": "reels/polk-2637367.mp4",
+        "media_id": "17917720878591004"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-11T23:07:16.386807-05:00",
       "id": 2
     },
     {

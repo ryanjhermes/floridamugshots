@@ -108,13 +108,14 @@
         "agency": "ORLANDO PD",
         "in_custody": true,
         "charge_score": 6.75,
-        "photo": "mugshots/orange-26040292.jpg",
+        "photo": null,
         "photo_score": 0.3,
         "score": 0.628,
-        "reel": "reels/orange-26040292.mp4"
+        "reel": "reels/orange-26040292.mp4",
+        "media_id": "18133857016845389"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-16T20:45:48.536372-05:00",
       "id": 3
     },
     {

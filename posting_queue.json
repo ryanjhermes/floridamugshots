@@ -196,13 +196,14 @@
         "agency": "LEE COUNTY SHERIFFS OFFICE",
         "in_custody": true,
         "charge_score": 4.9,
-        "photo": "mugshots/lee-1037626.jpg",
+        "photo": null,
         "photo_score": 0.84,
         "score": 0.707,
-        "reel": "reels/lee-1037626.mp4"
+        "reel": "reels/lee-1037626.mp4",
+        "media_id": "18105307187443431"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-17T20:26:37.552083-05:00",
       "id": 5
     },
     {

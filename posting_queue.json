@@ -1,132 +1,7 @@
 {
-  "created_at": "2026-12-18T08:08:20.035108-05:00",
-  "day": "2026-12-17",
+  "created_at": "2026-12-19T07:38:41.982790-05:00",
+  "day": "2026-12-18",
   "entries": [
-    {
-      "data": {
-        "id": "orange-26040375",
-        "county": "Orange",
-        "booking_number": "26040375",
-        "booked": "2026-12-16",
-        "name": "MARTINEZVILLEDA, RYAN ULICES",
-        "age": 24,
-        "sex": "M",
-        "charges": [
-          {
-            "desc": "ATT. ROBBERY W/FIREARM/DESTRUCTIVE DEVICE",
-            "statute": "812.13(2)(A)-17",
-            "level": "Felony",
-            "degree": "SECOND",
-            "detail": ""
-          },
-          {
-            "desc": "AGGRAVATED ASSAULT WITH A FIREARM",
-            "statute": "784.021(1)(A)-1",
-            "level": "Felony",
-            "degree": "THIRD",
-            "detail": ""
-          }
-        ],
-        "bond": null,
-        "agency": "ORANGE COUNTY SHERIFF OFFICE",
-        "in_custody": true,
-        "charge_score": 6.3,
-        "photo": null,
-        "photo_score": 0.58,
-        "score": 0.804,
-        "media_id": "18144642718745627"
-      },
-      "posted": true,
-      "posted_at": "2026-12-17T12:11:57.152330-05:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "id": "orange-26040396",
-        "county": "Orange",
-        "booking_number": "26040396",
-        "booked": "2026-12-16",
-        "name": "SIMPSON, KRIS MICHAEL",
-        "age": 57,
-        "sex": "M",
-        "charges": [
-          {
-            "desc": "URINATING OR DEFECATING IN PUBLIC",
-            "statute": "CITY43.6",
-            "level": "Misdemeanor",
-            "degree": "SECOND",
-            "detail": ""
-          }
-        ],
-        "bond": null,
-        "agency": "ORLANDO PD",
-        "in_custody": true,
-        "charge_score": 6.5,
-        "photo": null,
-        "photo_score": 0.48,
-        "score": 0.792,
-        "media_id": "18153178669492852"
-      },
-      "posted": true,
-      "posted_at": "2026-12-17T16:59:52.804224-05:00",
-      "id": 2
-    },
-    {
-      "data": {
-        "id": "lee-1037626",
-        "county": "Lee",
-        "booking_number": "1037626",
-        "booked": "2026-12-16",
-        "name": "BURTON, JUSTEN ANDREW",
-        "age": 40,
-        "sex": "M",
-        "charges": [
-          {
-            "desc": "TRAFFICKING IN FENTANYL - 14 GRAMS OR MORE",
-            "statute": "893.135-1c4a",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          },
-          {
-            "desc": "POSSESSION OF WEAPON - OR AMMO BY CONVICTED FLA FELON",
-            "statute": "790.23-1a",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          },
-          {
-            "desc": "AMPHETAMINE-TRAFFIC - TRAFFIC IN METH/AMPHETAMINE 14 GRAMS+",
-            "statute": "893.135-1f1",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          },
-          {
-            "desc": "POSSESSION OF PARAPHERNALIA",
-            "statute": "893.147-1",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          }
-        ],
-        "bond": null,
-        "agency": "LEE COUNTY SHERIFFS OFFICE",
-        "in_custody": true,
-        "charge_score": 4.9,
-        "photo": null,
-        "photo_score": 0.84,
-        "score": 0.707,
-        "media_id": "18105307187443431"
-      },
-      "posted": true,
-      "posted_at": "2026-12-17T20:26:37.552083-05:00",
-      "id": 3
-    },
     {
       "data": {
         "id": "orange-26040444",
@@ -152,12 +27,11 @@
         "photo": null,
         "photo_score": 0.46,
         "score": 0.784,
-        "reel": "reels/orange-26040444.mp4",
         "media_id": "18087335090397376"
       },
       "posted": true,
       "posted_at": "2026-12-18T11:45:02.069413-05:00",
-      "id": 4
+      "id": 1
     },
     {
       "data": {
@@ -184,12 +58,11 @@
         "photo": null,
         "photo_score": 0.37,
         "score": 0.715,
-        "reel": "reels/orange-26040526.mp4",
         "media_id": "18660460093045964"
       },
       "posted": true,
       "posted_at": "2026-12-18T16:10:38.338267-05:00",
-      "id": 5
+      "id": 2
     },
     {
       "data": {
@@ -223,33 +96,70 @@
         "photo": null,
         "photo_score": 1.0,
         "score": 0.691,
-        "reel": "reels/orange-26040453.mp4",
         "media_id": "17915715366303447"
       },
       "posted": true,
       "posted_at": "2026-12-18T19:23:59.501519-05:00",
-      "id": 6
+      "id": 3
     },
     {
       "data": {
-        "id": "orange-26040478",
+        "id": "orange-26040583",
         "county": "Orange",
-        "booking_number": "26040478",
-        "booked": "2026-12-17",
-        "name": "ROSADO QUINONES, ELIOT HOMMY",
-        "age": 51,
+        "booking_number": "26040583",
+        "booked": "2026-12-18",
+        "name": "DIAZ, ANGEL GUILLERMO",
+        "age": 42,
         "sex": "M",
         "charges": [
           {
-            "desc": "CONSPIRACY TO ENGAGE IN RACKETEERING",
-            "statute": "895.03(3)-3",
+            "desc": "ROBBERY: ARMED WITH A DEADLY WEAPON",
+            "statute": "812.13(2)(A)-3",
             "level": "Felony",
             "degree": "FIRST",
             "detail": ""
           },
           {
-            "desc": "UNLAWFUL USE OF A TWO-WAY COMMUN. DEVICE",
-            "statute": "934.215",
+            "desc": "GRAND THEFT 3RD DEGREE (>750, <$5000)",
+            "statute": "812.014(2)(C)(1)-100",
+            "level": "Felony",
+            "degree": "THIRD",
+            "detail": ""
+          }
+        ],
+        "bond": null,
+        "agency": "ORANGE COUNTY SHERIFF OFFICE",
+        "in_custody": true,
+        "charge_score": 6.8,
+        "photo": "mugshots/orange-26040583.jpg",
+        "photo_score": 0.36,
+        "score": 0.744,
+        "reel": "reels/orange-26040583.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 4
+    },
+    {
+      "data": {
+        "id": "orange-26040563",
+        "county": "Orange",
+        "booking_number": "26040563",
+        "booked": "2026-12-18",
+        "name": "MOHR, MELANIE KATHERYN",
+        "age": 54,
+        "sex": "F",
+        "charges": [
+          {
+            "desc": "AGGRAVATED BATTERY W/DEADLY WPN. (DOM VIO)",
+            "statute": "784.045(1)(A)(2)-17",
+            "level": "Felony",
+            "degree": "SECOND",
+            "detail": ""
+          },
+          {
+            "desc": "BATTERY ON PERSON 65 YEARS OF AGE OR OLDER",
+            "statute": "784.08(2)(C)",
             "level": "Felony",
             "degree": "THIRD",
             "detail": ""
@@ -259,10 +169,90 @@
         "agency": "ORANGE COUNTY SHERIFF OFFICE",
         "in_custody": true,
         "charge_score": 5.3,
-        "photo": "mugshots/orange-26040478.jpg",
-        "photo_score": 0.58,
-        "score": 0.651,
-        "reel": "reels/orange-26040478.mp4"
+        "photo": "mugshots/orange-26040563.jpg",
+        "photo_score": 0.74,
+        "score": 0.703,
+        "reel": "reels/orange-26040563.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 5
+    },
+    {
+      "data": {
+        "id": "polk-2638190",
+        "county": "Polk",
+        "booking_number": "2638190",
+        "booked": "2026-12-18",
+        "name": "ROMERO, HECTOR ABDON",
+        "age": 26,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "Attempted 2nd Deg Murder of LEO",
+            "statute": "777.04.1",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) ATTEMPTED 2ND DEG MURDER OF LEO",
+            "count": 1
+          },
+          {
+            "desc": "Aid or Assist Prisoner Escape",
+            "statute": "843.12",
+            "level": "",
+            "degree": "",
+            "detail": "(1 cnts) AID PRISONER ESCAPE",
+            "count": 1
+          }
+        ],
+        "bond": null,
+        "agency": "Polk County Sheriffs Office",
+        "in_custody": true,
+        "charge_score": 6.3,
+        "photo": "mugshots/polk-2638190.jpg",
+        "photo_score": 0.38,
+        "score": 0.687,
+        "reel": "reels/polk-2638190.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 6
+    },
+    {
+      "data": {
+        "id": "lee-1037778",
+        "county": "Lee",
+        "booking_number": "1037778",
+        "booked": "2026-12-18",
+        "name": "RYAN, JERRY LEE",
+        "age": 63,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "KIDNAP-FALSE IMPRISONMENT (FALSE IMPRISONMENT OF PERSON)",
+            "statute": "787.02-2",
+            "level": "Felony",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          },
+          {
+            "desc": "BATTERY (TOUCH OR STRIKE)",
+            "statute": "784.03-1a1",
+            "level": "Felony",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          }
+        ],
+        "bond": null,
+        "agency": "CAPE CORAL PD",
+        "in_custody": true,
+        "charge_score": 6.3,
+        "photo": "mugshots/lee-1037778.jpg",
+        "photo_score": 0.34,
+        "score": 0.673,
+        "reel": "reels/lee-1037778.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -270,65 +260,44 @@
     },
     {
       "data": {
-        "id": "orange-26040482",
+        "id": "orange-26040566",
         "county": "Orange",
-        "booking_number": "26040482",
-        "booked": "2026-12-17",
-        "name": "FONSECAGARCIA, HECTOR JOMAR",
-        "age": 31,
-        "sex": "M",
+        "booking_number": "26040566",
+        "booked": "2026-12-18",
+        "name": "ROACH, AMBER LYNN",
+        "age": 42,
+        "sex": "F",
         "charges": [
           {
-            "desc": "TRAFFICKING IN 28 GRAMS OR MORE OF FENTANYL",
-            "statute": "893.135(1)(C)(4)-2",
-            "level": "Felony",
-            "degree": "FIRST",
-            "detail": ""
-          },
-          {
-            "desc": "CONSPIRACY TO ENGAGE IN RACKETEERING",
-            "statute": "895.03(3)-3",
-            "level": "Felony",
-            "degree": "FIRST",
-            "detail": ""
-          },
-          {
-            "desc": "TRAFFICKING IN 14 GRAMS OR MORE OF FENTANYL (15 YEAR MIN MAN)",
-            "statute": "893.135(1)(C)(4)-1",
-            "level": "Felony",
-            "degree": "FIRST",
-            "detail": ""
-          },
-          {
-            "desc": "CONSP. TO TRAFFIC IN 28 GRAMS OR MORE OF FENTANYL",
-            "statute": "893.135(1)(C)-74",
-            "level": "Felony",
-            "degree": "FIRST",
-            "detail": ""
-          },
-          {
-            "desc": "POSSESS PLACE/STRUC TRAFFIC CONTR. SUBST",
-            "statute": "893.1351(2)",
-            "level": "Felony",
-            "degree": "SECOND",
-            "detail": ""
-          },
-          {
-            "desc": "UNLAWFUL USE OF A TWO-WAY COMMUN. DEVICE",
-            "statute": "934.215",
+            "desc": "BURGLARY OF CONVEYANCE",
+            "statute": "810.02(1)(B)(1)",
             "level": "Felony",
             "degree": "THIRD",
+            "detail": ""
+          },
+          {
+            "desc": "BURGLARY OF CONVEYANCE",
+            "statute": "810.02(1)(B)(1)",
+            "level": "Felony",
+            "degree": "THIRD",
+            "detail": ""
+          },
+          {
+            "desc": "POSSESSION OF DRUG PARAPHERNALIA",
+            "statute": "893.147(1)",
+            "level": "Misdemeanor",
+            "degree": "FIRST",
             "detail": ""
           }
         ],
         "bond": null,
         "agency": "ORANGE COUNTY SHERIFF OFFICE",
         "in_custody": true,
-        "charge_score": 6.2,
-        "photo": "mugshots/orange-26040482.jpg",
-        "photo_score": 0.29,
-        "score": 0.648,
-        "reel": "reels/orange-26040482.mp4"
+        "charge_score": 4.1,
+        "photo": "mugshots/orange-26040566.jpg",
+        "photo_score": 1.0,
+        "score": 0.655,
+        "reel": "reels/orange-26040566.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -336,63 +305,58 @@
     },
     {
       "data": {
-        "id": "lee-1037690",
-        "county": "Lee",
-        "booking_number": "1037690",
-        "booked": "2026-12-17",
-        "name": "ALANIZ, YARIMA",
+        "id": "orange-26040553",
+        "county": "Orange",
+        "booking_number": "26040553",
+        "booked": "2026-12-18",
+        "name": "CORCHADO, SHANIA",
         "age": 32,
         "sex": "F",
         "charges": [
           {
-            "desc": "DUI-UNLAW BLD ALCH - REFUSAL SUBMIT DUI TESTING",
-            "statute": "316.1939-1d",
+            "desc": "BATTERY ON LAW ENFORCEMENT OFFICER",
+            "statute": "784.07(2)(B)-3",
             "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
+            "degree": "THIRD",
+            "detail": ""
           },
           {
-            "desc": "DUI-UNLAW BLD ALCH - DUI INFLUENCE OF ALCOHOL OR DRUGS",
-            "statute": "316.193-1a",
+            "desc": "RESISTING OFFICER WITH VIOLENCE",
+            "statute": "843.01(1)",
             "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
+            "degree": "THIRD",
+            "detail": ""
           },
           {
-            "desc": "BATTERY - BATTERY ON SPECIFIED PERSONNEL",
-            "statute": "784.07-2b",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          },
-          {
-            "desc": "RESIST OFFICER - OBSTRUCT W/O VIOLENCE",
-            "statute": "843.02",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          },
-          {
-            "desc": "PROB VIOLATION",
-            "statute": "948.06",
+            "desc": "BATTERY (DATING VIOLENCE)",
+            "statute": "784.03-15",
             "level": "Misdemeanor",
-            "degree": "",
-            "detail": "",
-            "count": 1
+            "degree": "FIRST",
+            "detail": ""
+          },
+          {
+            "desc": "RESISTING OFFICER WITHOUT VIOLENCE",
+            "statute": "843.02",
+            "level": "Misdemeanor",
+            "degree": "FIRST",
+            "detail": ""
+          },
+          {
+            "desc": "LEAVING SCENE OF ACC./UNATT. VEH. OR PROP.",
+            "statute": "316.063(1)",
+            "level": "Misdemeanor",
+            "degree": "SECOND",
+            "detail": ""
           }
         ],
-        "bond": 10000.0,
-        "agency": "LEE COUNTY SHERIFFS OFFICE",
+        "bond": null,
+        "agency": "ORANGE COUNTY SHERIFF OFFICE",
         "in_custody": true,
-        "charge_score": 4.45,
-        "photo": "mugshots/lee-1037690.jpg",
-        "photo_score": 0.54,
-        "score": 0.527,
-        "reel": "reels/lee-1037690.mp4"
+        "charge_score": 5.7,
+        "photo": "mugshots/orange-26040553.jpg",
+        "photo_score": 0.45,
+        "score": 0.638,
+        "reel": "reels/orange-26040553.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -400,26 +364,127 @@
     },
     {
       "data": {
-        "id": "lee-1037736",
-        "county": "Lee",
-        "booking_number": "1037736",
-        "booked": "2026-12-17",
-        "name": "PRESTON, CEDRICK GILL",
-        "age": 37,
+        "id": "orange-26040582",
+        "county": "Orange",
+        "booking_number": "26040582",
+        "booked": "2026-12-18",
+        "name": "MENDEZ, JOSHUA GABRIEL",
+        "age": 27,
         "sex": "M",
         "charges": [
           {
-            "desc": "DRUGS-POSSESS (POSSESS CONTROLLED SUBSTANCE W/O PRESCRIPTION)",
-            "statute": "893.13-6a",
+            "desc": "BATTERY ON LAW ENFORCEMENT OFFICER",
+            "statute": "784.07(2)(B)-3",
+            "level": "Felony",
+            "degree": "THIRD",
+            "detail": ""
+          },
+          {
+            "desc": "DUI-UNLAW BLD ALCH-REFUSAL SUBMIT DUI TESTING",
+            "statute": "316.1939(1)",
+            "level": "Misdemeanor",
+            "degree": "SECOND",
+            "detail": ""
+          },
+          {
+            "desc": "DUI-UNLAW BLD ALCH-DUI INFLUENCE OF ALCOHOL OR DRUGS",
+            "statute": "316.193(1)(A)",
+            "level": "Misdemeanor",
+            "degree": "SECOND",
+            "detail": ""
+          }
+        ],
+        "bond": null,
+        "agency": "2026CF005242AO",
+        "in_custody": true,
+        "charge_score": 5.1,
+        "photo": "mugshots/orange-26040582.jpg",
+        "photo_score": 0.63,
+        "score": 0.633,
+        "reel": "reels/orange-26040582.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 10
+    },
+    {
+      "data": {
+        "id": "lee-1037786",
+        "county": "Lee",
+        "booking_number": "1037786",
+        "booked": "2026-12-18",
+        "name": "JAMES, MICHAEL LYNNE",
+        "age": 69,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "DUI-UNLAW BLD ALCH (DUI DAMAGE TO PROPERTY OR PERSON OF ANOTHER)",
+            "statute": "316.193-3c1",
+            "level": "Misdemeanor",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          },
+          {
+            "desc": "DUI-UNLAW BLD ALCH (DUI INFLUENCE OF ALCOHOL OR DRUGS)",
+            "statute": "316.193-1a",
+            "level": "Misdemeanor",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          },
+          {
+            "desc": "DUI-UNLAW BLD ALCH (REFUSAL SUBMIT DUI TESTING)",
+            "statute": "316.1939-1d",
+            "level": "Misdemeanor",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          },
+          {
+            "desc": "HIT AND RUN (LEAVE SCENE OF CRASH INVOLVE DAMAGE TO PROP)",
+            "statute": "316.061-1",
+            "level": "Misdemeanor",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          }
+        ],
+        "bond": 2150.0,
+        "agency": "CAPE CORAL PD",
+        "in_custody": false,
+        "charge_score": 3.57,
+        "photo": "mugshots/lee-1037786.jpg",
+        "photo_score": 0.25,
+        "score": 0.286,
+        "reel": "reels/lee-1037786.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 11
+    },
+    {
+      "data": {
+        "id": "lee-1037757",
+        "county": "Lee",
+        "booking_number": "1037757",
+        "booked": "2026-12-18",
+        "name": "DONALSON, WILLIAM JR.",
+        "age": 63,
+        "sex": "M",
+        "charges": [
+          {
+            "desc": "VEH THEFT (GRAND THEFT OF MOTOR VEHICLE)",
+            "statute": "812.014-2c6",
             "level": "Felony",
             "degree": "",
             "detail": "",
             "count": 1
           },
           {
-            "desc": "FAILURE TO APPEAR (FAILURE TO APPEAR FOR MISDEMEANOR OFFENSE)",
-            "statute": "843.15-1b",
-            "level": "Misdemeanor",
+            "desc": "BATTERY (TOUCH OR STRIKE)",
+            "statute": "784.03-1a1",
+            "level": "Felony",
             "degree": "",
             "detail": "",
             "count": 1
@@ -428,46 +493,54 @@
         "bond": null,
         "agency": "LEE COUNTY SHERIFFS OFFICE",
         "in_custody": true,
-        "charge_score": 2.3,
-        "photo": "mugshots/lee-1037736.jpg",
-        "photo_score": 0.73,
-        "score": 0.33,
-        "reel": "reels/lee-1037736.mp4"
+        "charge_score": 3.8,
+        "photo": "mugshots/lee-1037757.jpg",
+        "photo_score": 0.16,
+        "score": 0.281,
+        "reel": "reels/lee-1037757.mp4"
       },
       "posted": false,
       "posted_at": null,
-      "id": 10
+      "id": 12
     },
     {
       "data": {
-        "id": "lee-1037734",
+        "id": "lee-1037789",
         "county": "Lee",
-        "booking_number": "1037734",
-        "booked": "2026-12-17",
-        "name": "MINNS, DERICK JEROME JR",
-        "age": 31,
+        "booking_number": "1037789",
+        "booked": "2026-12-18",
+        "name": "STUMP, CHRISTIAN EDWARD",
+        "age": 24,
         "sex": "M",
         "charges": [
           {
-            "desc": "PROB VIOLATION (OR COMMTY CONT RE UNK/FEL/MISD/JUV NON CRITRIA)",
-            "statute": "948.06",
+            "desc": "LARC - GRAND THEFT PROPERTY VALUE $750-$5K",
+            "statute": "812.014-2c1",
             "level": "Felony",
             "degree": "",
             "detail": "",
             "count": 1
           },
           {
-            "desc": "MOVING TRAFFIC VIOL (DRIV WHILE LIC SUSPEND REVOCATION EQUIV STATUS)",
-            "statute": "322.34-2a",
+            "desc": "STOLEN PROP-DEAL IN - DEALING TRAFFIC STOLEN PROPERTY",
+            "statute": "812.019-1",
             "level": "Felony",
             "degree": "",
             "detail": "",
             "count": 1
           },
           {
-            "desc": "MOVING TRAFFIC VIOL (DRIVE WHILE LIC SUSP HABITUAL OFFENDER)",
-            "statute": "322.34-5",
+            "desc": "FRAUD - FALSE OWNER INFO PAWNED ITEMS $300+",
+            "statute": "539.001-8b8b",
             "level": "Felony",
+            "degree": "",
+            "detail": "",
+            "count": 1
+          },
+          {
+            "desc": "TRESPASSING (TRESPASS FAIL TO LEAVE PROP ON ORDER OF OWNER)",
+            "statute": "810.09-2a",
+            "level": "Misdemeanor",
             "degree": "",
             "detail": "",
             "count": 1
@@ -476,91 +549,11 @@
         "bond": null,
         "agency": "FORT MYERS POLICE DEPT",
         "in_custody": true,
-        "charge_score": 2.6,
-        "photo": "mugshots/lee-1037734.jpg",
-        "photo_score": 0.45,
-        "score": 0.257,
-        "reel": "reels/lee-1037734.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 11
-    },
-    {
-      "data": {
-        "id": "lee-1037700",
-        "county": "Lee",
-        "booking_number": "1037700",
-        "booked": "2026-12-17",
-        "name": "SIEMIENSKA, MADELEINE",
-        "age": 44,
-        "sex": "F",
-        "charges": [
-          {
-            "desc": "DRUGS-POSSESS (POSSESS CONTROLLED SUBSTANCE W/O PRESCRIPTION)",
-            "statute": "893.13-6a",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 2
-          },
-          {
-            "desc": "DRUG EQUIP-POSSESS (AND OR USE)",
-            "statute": "893.147-1",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 2
-          },
-          {
-            "desc": "DRUG EQUIP-POSSESS (USE POSS MFGR PARAPHERNALIA TO TRANSPORT DRUGS)",
-            "statute": "893.147-4",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          }
-        ],
-        "bond": 8500.0,
-        "agency": "LEE COUNTY SHERIFFS OFFICE",
-        "in_custody": true,
-        "charge_score": 3.06,
-        "photo": "mugshots/lee-1037700.jpg",
-        "photo_score": 0.25,
-        "score": 0.234,
-        "reel": "reels/lee-1037700.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 12
-    },
-    {
-      "data": {
-        "id": "lee-1037703",
-        "county": "Lee",
-        "booking_number": "1037703",
-        "booked": "2026-12-17",
-        "name": "RAMOS-RAMIREZ, NELSON",
-        "age": 28,
-        "sex": "M",
-        "charges": [
-          {
-            "desc": "MOVING TRAFFIC VIOL (DRIVE WHILE LIC SUSP HABITUAL OFFENDER)",
-            "statute": "322.34-5",
-            "level": "Felony",
-            "degree": "",
-            "detail": "",
-            "count": 1
-          }
-        ],
-        "bond": 2500.0,
-        "agency": "LEE COUNTY SHERIFFS OFFICE",
-        "in_custody": false,
-        "charge_score": 2.2,
-        "photo": "mugshots/lee-1037703.jpg",
-        "photo_score": 0.47,
-        "score": 0.212,
-        "reel": "reels/lee-1037703.mp4"
+        "charge_score": 2.9,
+        "photo": "mugshots/lee-1037789.jpg",
+        "photo_score": 0.43,
+        "score": 0.275,
+        "reel": "reels/lee-1037789.mp4"
       },
       "posted": false,
       "posted_at": null,

@@ -131,13 +131,14 @@
         "agency": "ORANGE COUNTY SHERIFF OFFICE",
         "in_custody": true,
         "charge_score": 6.8,
-        "photo": "mugshots/orange-26040583.jpg",
+        "photo": null,
         "photo_score": 0.36,
         "score": 0.744,
-        "reel": "reels/orange-26040583.mp4"
+        "reel": "reels/orange-26040583.mp4",
+        "media_id": "18124928503757810"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-19T10:50:36.808575-05:00",
       "id": 4
     },
     {

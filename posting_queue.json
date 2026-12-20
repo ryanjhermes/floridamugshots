@@ -259,13 +259,14 @@
         "agency": "OCOEE PD",
         "in_custody": true,
         "charge_score": 5.6,
-        "photo": "mugshots/orange-26040744.jpg",
+        "photo": null,
         "photo_score": 0.74,
         "score": 0.752,
-        "reel": "reels/orange-26040744.mp4"
+        "reel": "reels/orange-26040744.mp4",
+        "media_id": "18126127931052948"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-20T18:25:10.515221-05:00",
       "id": 7
     },
     {

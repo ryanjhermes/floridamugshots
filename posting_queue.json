@@ -252,13 +252,14 @@
         "agency": "CAPE CORAL PD",
         "in_custody": true,
         "charge_score": 6.3,
-        "photo": "mugshots/lee-1037778.jpg",
+        "photo": null,
         "photo_score": 0.34,
         "score": 0.673,
-        "reel": "reels/lee-1037778.mp4"
+        "reel": "reels/lee-1037778.mp4",
+        "media_id": "17996432784075378"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-19T20:50:11.075911-05:00",
       "id": 7
     },
     {

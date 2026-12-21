@@ -223,13 +223,14 @@
         "agency": "ORANGE COUNTY CLERK OF COURT",
         "in_custody": true,
         "charge_score": 6.2,
-        "photo": "mugshots/orange-26040754.jpg",
+        "photo": null,
         "photo_score": 0.7,
         "score": 0.864,
-        "reel": "reels/orange-26040754.mp4"
+        "reel": "reels/orange-26040754.mp4",
+        "media_id": "17873854956658304"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-21T15:12:21.981896-05:00",
       "id": 4
     },
     {

@@ -4,8 +4,9 @@ name: Refresh Instagram Token
 # Weekly refresh keeps it alive. Needs secret GH_SECRETS_PAT: a fine-grained token for this repo
 # with "Secrets: read and write", so the job can store the refreshed token.
 on:
-  schedule:
-    - cron: '0 15 * * 1'  # Mondays
+  # PAUSED 2026-12-22: posting is suspended. Uncomment to resume (see CLAUDE.md).
+  # schedule:
+  #   - cron: '0 15 * * 1'  # Mondays
   workflow_dispatch:
 
 jobs:

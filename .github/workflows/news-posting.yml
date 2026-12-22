@@ -1,10 +1,11 @@
 name: News Post
 
 on:
-  schedule:
-    # config.NEWS_HOURS = 2 PM and 6 PM Eastern: 18/22 UTC in EDT, 19/23 UTC in EST.
-    # `news pick` acts only inside a news hour and once per slot, so the off-season runs exit early.
-    - cron: '20 18,19,22,23 * * *'
+  # PAUSED 2026-12-22: posting is suspended. Uncomment to resume (see CLAUDE.md).
+  # schedule:
+  #   # config.NEWS_HOURS = 2 PM and 6 PM Eastern: 18/22 UTC in EDT, 19/23 UTC in EST.
+  #   # `news pick` acts only inside a news hour and once per slot, so the off-season runs exit early.
+  #   - cron: '20 18,19,22,23 * * *'
   workflow_dispatch:
     inputs:
       dry_run:

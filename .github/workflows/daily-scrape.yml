@@ -1,9 +1,10 @@
 name: Daily Scrape
 
 on:
-  schedule:
-    # 06:30 UTC = 2:30 AM EDT / 1:30 AM EST, after Orange regenerates its booking PDF (~1:07 AM local)
-    - cron: '30 6 * * *'
+  # PAUSED 2026-12-22: posting is suspended. Uncomment to resume (see CLAUDE.md).
+  # schedule:
+  #   # 06:30 UTC = 2:30 AM EDT / 1:30 AM EST, after Orange regenerates its booking PDF (~1:07 AM local)
+  #   - cron: '30 6 * * *'
   workflow_dispatch:
 
 jobs:

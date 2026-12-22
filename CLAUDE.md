@@ -7,6 +7,11 @@ brief is `README.md`. Minneapolis is the reference for patterns (queue, slots, P
 `post-next --dry-run`). It has **not run on GitHub Actions or posted to Instagram yet**. DM removal handling, news
 posts and Hillsborough are not built.
 
+**PAUSED (Dec 22 2026):** all automation is suspended at Ryan's request. All five workflows are disabled in GitHub
+Actions and their `schedule`/`push` triggers are commented out. Don't re-enable without being asked. To resume:
+uncomment the triggers, enable the workflows, and clear or re-scrape the old queue before posting. Token refresh is
+off too, so the Instagram token should expire around Feb 19 2027.
+
 ## Layout
 
 ```

@@ -1,10 +1,11 @@
 name: Instagram Posting
 
 on:
-  schedule:
-    # Hourly through the Eastern day in both EDT and EST. `python -m bot preflight` acts only in
-    # config.POSTING_HOURS slots; other runs exit in seconds.
-    - cron: '7 0-3,11-23 * * *'
+  # PAUSED 2026-12-22: posting is suspended. Uncomment to resume (see CLAUDE.md).
+  # schedule:
+  #   # Hourly through the Eastern day in both EDT and EST. `python -m bot preflight` acts only in
+  #   # config.POSTING_HOURS slots; other runs exit in seconds.
+  #   - cron: '7 0-3,11-23 * * *'
   workflow_dispatch:  # Posts the next queued booking now
 
 jobs:

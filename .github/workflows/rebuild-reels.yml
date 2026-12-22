@@ -4,9 +4,10 @@ name: Rebuild Reels
 # So a design change wouldn't show until the next scrape. This re-renders the queue and redeploys
 # Pages whenever the Reel design changes (or on demand).
 on:
-  push:
-    branches: [main]
-    paths: ['bot/reels.py', 'fonts/**', 'site/**']
+  # PAUSED 2026-12-22: posting is suspended. Uncomment to resume (see CLAUDE.md).
+  # push:
+  #   branches: [main]
+  #   paths: ['bot/reels.py', 'fonts/**', 'site/**']
   workflow_dispatch:
 
 jobs:
